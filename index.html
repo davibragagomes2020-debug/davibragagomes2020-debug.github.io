@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculo IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Calculadora de IMC</h1>
+        <div class="calculadora">
+            <p>Nome: <input type="text" id="inNome"></p>
+            <p>Sexo: 
+                <select id="inSexo">
+                    <option value="M">Masculino</option>
+                    <option value="F">Feminino</option>
+                </select>
+            </p>
+            <p>Peso (kg): <input type="number" id="inPeso" step="0.1"></p>
+            <p>Altura (m): <input type="number" id="inAltura" step="0.01"></p>
+            <button onclick="calcularIMC()">Calcular e Registrar</button>
+        </div>
+
+        <div id="outResultado"></div>
+
+        <hr>
+
+        <section class="contato">
+            <h2>Fale Conosco</h2>
+            <p>Seu Nome: <input type="text" id="contatoNome"></p>
+            <p>Mensagem: <textarea id="contatoMsg"></textarea></p>
+            <button onclick="enviarContato()">Enviar Mensagem</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
